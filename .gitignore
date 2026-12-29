@@ -1,0 +1,4 @@
+.netlify
+*.tmp
+Thumbs.db
+.DS_Store
